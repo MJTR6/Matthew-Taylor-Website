@@ -1,0 +1,77 @@
+<DOCTYPE class="html"></DOCTYPE>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      * {
+         font-family: SaiyanFont;
+      }
+      .container {
+   display: flex;
+   justify-content: center; /* pushes them apart */
+   align-items: flex-start; /* keeps them vertically aligned */
+   gap: 80px;
+   margin-top: 100px;
+ }
+
+ .contact-form {
+        max-width: 500px;
+        margin: 50px auto;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+      }
+
+      .contact-form button {
+        padding: 10px 20px;
+        cursor: pointer;
+      }
+.text3{
+  position: absolute;
+  right: 50px;
+    width: 600px;
+font-size: 45px;
+}
+ </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+    
+        </div>
+<ul>
+  <img src="website logo project.jpg"  width="150" height="150">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="releasedates.html">Release Dates</a></li>
+  <li><a href="listofanime.html">List Of Anime And Manga</a></li>
+  <li><a href="mostrecentreleases.html">Recent Releases</a></li>
+</ul>
+<div class="container">
+ <div class="contact-form">
+  <h2>Contact Us</h2>
+
+  <form id="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <input type="email" name="email" placeholder="Your Email" required>
+
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="successMessage" style="display:none; color: green;">
+    Message sent!
+  </p>
+ </div>
+ <div class="text3">
+  <p>
+    At Animeandmangainfo.co.uk we aim to provide our users with a place they can find out anime release dates, what has released recently and even some anime recommendations from a collective of people who I have asked.
+  </p>
+ </div>
+</div>
+</body>
